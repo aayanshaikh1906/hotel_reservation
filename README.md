@@ -1,95 +1,81 @@
-# 🏥 Hospital Analytics Project
+# 🏨 Hotel Reservation Analysis | SQL & Power BI
 
 ## 📌 Project Overview
-An end-to-end Hospital Analytics project developed using **Microsoft SQL Server** and **Power BI** to clean, transform, analyze, and visualize healthcare data.
 
-The project follows a **Bronze–Silver–Gold data architecture** to organize the data processing workflow and generate meaningful insights into patient demographics, hospital performance, admissions, and financial metrics.
+An end-to-end Hotel Reservation Analysis project using **Microsoft SQL Server** and **Power BI** to analyze hotel booking data, identify booking trends, understand customer behavior, and generate meaningful business insights.
+
+The project focuses on reservation patterns, cancellations, customer segmentation, room preferences, and revenue analysis through SQL queries and interactive Power BI dashboards.
 
 ## 🎯 Project Objectives
-- Clean and transform raw healthcare datasets.
-- Remove duplicate records and standardize inconsistent values.
-- Handle missing values and incorrect data types.
-- Develop analytical datasets using SQL Server.
-- Build interactive Power BI dashboards.
-- Identify meaningful insights from healthcare data.
+
+- Analyze hotel booking and reservation trends.
+- Identify factors influencing booking cancellations.
+- Understand customer booking behavior.
+- Analyze room preferences and market segments.
+- Evaluate estimated revenue and booking performance.
+- Build an interactive Power BI dashboard.
 
 ## 🛠️ Tools & Technologies
+
 - Microsoft SQL Server
 - SQL
 - Microsoft Power BI
 - DAX
 - Data Cleaning
-- Data Transformation
-- Data Visualization
-- Data Analytics
-
-## 🏗️ Data Architecture
-
-The project follows the Medallion Architecture:
-
-**1. Bronze Layer**
-- Stores raw healthcare data.
-- Maintains the original dataset for further processing.
-
-**2. Silver Layer**
-- Removes duplicate records.
-- Standardizes patient and hospital information.
-- Handles invalid and missing values.
-- Converts columns into appropriate data types.
-
-**3. Gold Layer**
-- Contains four analytical datasets:
-  - Patient Analysis
-  - Hospital Analysis
-  - Financial Analysis
-  - Healthcare Analysis
-
-## 📊 Power BI Dashboard
-
-The project includes a five-page interactive Power BI dashboard covering different aspects of hospital operations and healthcare analytics.
-
-The dashboards provide insights into:
-- Patient demographics and medical conditions.
-- Hospital performance and admissions.
-- Financial and billing analysis.
-- Healthcare trends and key performance indicators.
-
-## 📁 Repository Structure
-
-```text
-Hospital-Analytics-Project/
-│
-├── SQL/
-│   ├── Bronze/
-│   ├── Silver/
-│   └── Gold/
-│
-├── PowerBI/
-│   └── Hospital_analysis.pbix
-│
-├── Dashboard_Screenshots/
-│
-└── README.md
-```
-
-## 📈 Project Results
-- Processed and cleaned 54,966 healthcare admission records.
-- Developed four analytical datasets using SQL.
-- Created an interactive five-page Power BI dashboard.
-- Organized the complete workflow using Bronze, Silver, and Gold layers.
-
-## 👨‍💻 Skills Demonstrated
-- SQL Query Writing
-- Data Cleaning & Transformation
-- Data Validation
 - Data Analysis
-- Data Modeling
+- Data Visualization
+- Business Intelligence
+
+## 📊 Dashboard Preview
+
+## 📊 Dashboard Preview
+
+<p align="center">
+  <img src="Screenshots/Dashboard.png" 
+       alt="Hotel Reservation Power BI Dashboard" 
+       width="100%">
+</p>
+
+## 📈 Key Performance Indicators
+
+- Total Bookings
+- Successful Bookings
+- Cancelled Bookings
+- Cancellation Rate
+- Average Price per Room
+- Estimated Revenue
+
+## 🔍 Key Analysis
+
+- Booking status analysis
+- Monthly booking and cancellation trends
+- Market segment performance
+- Room type preferences
+- Repeat vs. new guest analysis
+- Average room price analysis
+- Revenue analysis
+
+## 💡 Skills Demonstrated
+
+- SQL Query Writing
+- Data Exploration
+- Data Analysis
+- Data Cleaning
 - DAX Measures
+- Calculated Columns
 - Power BI Dashboard Development
 - Data Visualization
 - Analytical Thinking
 
-## 🔗 Author
+## 📁 Repository Contents
+
+- SQL queries used for data analysis.
+- Power BI dashboard file (.pbix).
+- Dashboard screenshots.
+- Project documentation.
+
+## 👨‍💻 Author
+
 **Aayan Nabilal Shaikh**
 
 GitHub: [@aayanshaikh1906](https://github.com/aayanshaikh1906)
