@@ -26,7 +26,6 @@ The project focuses on reservation patterns, cancellations, customer segmentatio
 - Data Visualization
 - Business Intelligence
 
-## 📊 Dashboard Preview
 
 ## 📊 Dashboard Preview
 
